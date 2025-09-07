@@ -1,0 +1,34 @@
+### Register a new user
+POST http://localhost:4000/register
+Content-Type: application/json
+
+{
+  "email": "testuser@example.com",
+  "password": "password123"
+}
+
+###
+
+### Login with registered user
+POST http://localhost:4000/login
+Content-Type: application/json
+
+{
+  "email": "testuser@example.com",
+  "password": "password123"
+}
+
+###
+
+### Check active session
+GET http://localhost:4000/session
+
+###
+
+### Access protected dashboard (must be logged in)
+GET http://localhost:4000/dashboard
+
+###
+
+### Logout
+POST http://localhost:4000/logout
